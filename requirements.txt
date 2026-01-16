@@ -56,7 +56,7 @@ decorator==5.2.1
 defusedxml==0.7.1
 dill==0.3.7
 distlib==0.4.0
-distributed==2023.5.0
+distributed==2026.1.1
 distro==1.9.0
 einops==0.8.1
 emcee==3.1.6
