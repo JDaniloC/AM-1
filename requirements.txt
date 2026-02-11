@@ -45,7 +45,7 @@ confection==0.1.5
 ConfigSpace==0.4.21
 contourpy==1.1.1
 crcmod==1.7
-cryptography==46.0.3
+cryptography==46.0.5
 cycler==0.12.1
 cymem==2.0.11
 Cython==3.2.1
